@@ -1,0 +1,21 @@
+{
+  "version": "0.0.1",
+  "rc": 1,
+  "branch": "rc/0.0.1-rc.1",
+  "baseMaster": "25ec75ee1b6b5dc044c5845f12757a14a951a28a",
+  "baseTag": "v0.0.0",
+  "tasks": [
+    7
+  ],
+  "taskRepository": "ControleOnline/react-native-cielo-payment",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/react-native-cielo-payment": "b6c343738602b1957e4fd59a43b225b5584e7cab"
+  },
+  "sources": {
+    "task-7": "3179447747351b8d1fdaea9c78d77402d98aa0ef"
+  },
+  "validation": {
+    "rc1": "Pacote agents-brain-community#574 em lote (Kim 24/12): so a renomeacao agents-mcp -> agents-brain-community, sem mudanca de codigo."
+  }
+}
